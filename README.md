@@ -24,3 +24,6 @@ outperforming every network variant. This work extends WamOL and
 derivative-constrained physics-informed neural networks to commodities,
 contributing an identifiability analysis and a hard-constrained estimator rather
 than a residual-based architecture.
+
+# Pre-print
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7677598
