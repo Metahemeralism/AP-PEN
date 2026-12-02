@@ -1,4 +1,4 @@
-The accompanying code for my thesis submitted in part fulfilment of the Masters of Engineering with Finance from University College London 01/09/26 (Received the award for highest scoring thesis in my masters program)
+The accompanying code for my thesis submitted in part fulfilment of the Masters of Engineering with Finance from University College London 01/09/26 (Received the award for highest scoring thesis in the program)
 
 # AP-PEN
 
